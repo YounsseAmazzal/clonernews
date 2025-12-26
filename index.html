@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacker News Pro</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Cloner News</h1>
+        <div id="new-content-toast" class="toast hidden"></div>
+    </header>
+
+    <nav>
+        <button onclick="switchFeed('newstories')">New Stories</button>
+        <button onclick="switchFeed('jobstories')">Jobs</button>
+        <button onclick="switchFeed('toppolls')">Polls</button>
+    </nav>
+
+    <main id="news-feed"></main>
+
+    <!-- Loader element for Intersection Observer -->
+    <div id="loading-indicator" class="loader-box">
+        <div class="spinner"></div>
+    </div>
+
+    <script type="module" src="./js/init.js"></script>
+</body>
+</html>
